@@ -1,0 +1,14 @@
+interface:
+  display_name: Стаття для СІТ у сфері безпеки та оборони
+  short_description: Редагування рукопису за вимогами журналу СІТ у СБО
+  default_prompt: Застосуй $edit-sit-sbo до мого чернеткового рукопису. Підготуй одноколонковий
+    Word без прізвищ авторів, перевір формули й обидва списки джерел.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

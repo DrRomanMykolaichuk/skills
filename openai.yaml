@@ -1,0 +1,20 @@
+interface:
+  display_name: ubuntu nvidia recovery
+  short_description: 'Покрокове швидке відновлення графіки NVIDIA в Ubuntu після оновлення
+    ядра:
+
+    чорний екран, низька роздільна здатність, другий монітор, nvidia-smi,
+
+    відсутній модуль, конфлікт APT, GRUB, CUDA та перевірка працездатності.
+
+    Спочатку повертає користувача до останнього робочого ядра без перевстановлення
+    ОС.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
